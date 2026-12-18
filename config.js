@@ -11,7 +11,7 @@ const LINKS = {
   raffle: '',       // raffle ticket purchase
   donate: 'https://thearcofdfw.app.neoncrm.com/forms/32'
 };
-const SITE_URL = ''; // e.g. 'https://dinks4disabilityrights.org' — public address of this site, for "Copy the event link"
+const SITE_URL = 'https://zuba213213.github.io/dinksfordisabilityrights/'; // e.g. 'https://dinks4disabilityrights.org' — public address of this site, for "Copy the event link"
 
 /* ---- EDIT HERE: sponsors. Gold & Silver: {name, logo, url}. Bronze: business name only. ---- */
 const SPONSORS = {
